@@ -44,5 +44,5 @@ for i in "${!dimensions[@]}"; do
 
     # Run the evaluation script
     torchrun --nproc_per_node=${GPUS} --standalone \
-        evaluate.py --videos_path $videos_path --dimension $dimension
+        evaluate.py --videos_path $videos_path --dimension $dimension --output_path ./evaluation_results/videocrafter-1
 done
