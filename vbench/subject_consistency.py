@@ -44,7 +44,7 @@ def subject_consistency(model, video_list, device, read_frame):
             for tmp_path in tmp_paths:
                 images.append(image_transform(Image.open(tmp_path)))
         else:
-            images = load_video(video_path)
+            images = load_video(video_path) # [T, C, H, W]
             images = image_transform(images)
         for i in range(len(images)):
             with torch.no_grad():
