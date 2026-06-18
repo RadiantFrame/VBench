@@ -38,6 +38,3 @@ for dimension in "${dimensions[@]}"; do
         --dimension "$dimension" \
         --output_path ./evaluation_results/Wan2.1-T2V-1.3B
 done
-
-
-python scripts/cal_final_score.py --zip_file 
